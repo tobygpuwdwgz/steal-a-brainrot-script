@@ -4,7 +4,7 @@
 ![Downloads](https://img.shields.io/badge/Downloads-150K+-blueviolet?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Working%202026-blueviolet?style=for-the-badge)
 
-[![Download Steal a Brainrot Script](https://img.shields.io/badge/Download%20Steal%20a%20Brainrot%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download Steal a Brainrot Script](https://img.shields.io/badge/Download%20Steal%20a%20Brainrot%20Script-blueviolet?style=for-the-badge&logo=roblox&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
 ---
 
@@ -47,9 +47,9 @@ The most reliable **Steal a Brainrot Script** for Roblox — Auto Steal, ESP and
 
 <div align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://rckeymftgtad.github.io/windows-setup/)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://ovvuqipxwxtk.github.io/win-core/)
 
-[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://rckeymftgtad.github.io/macos-setup/)
+[![Download for macOS](https://img.shields.io/badge/Download_for_macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ovvuqipxwxtk.github.io/mac-core/)
 
 </div>
 
